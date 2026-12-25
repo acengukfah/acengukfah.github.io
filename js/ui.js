@@ -233,7 +233,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
   // Contact Form Submission (Direct to Gmail via Google Apps Script)
   const contactForm = document.getElementById('contactForm');
-  const GMAIL_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxT2Rcl1ks-_svLK-RuftdMW8JLDgn2TuJRvD-iqLBliQ1VP84JRiTRRc1tS8S1jqSnpQ/exec';
+  const GMAIL_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyoMYMLZmDgn9iqg1nK7eapkjSa9Ghh2smX831V0dcAl4cKWRtNyyazjAHcWqoVin6efw/exec';
 
   if (contactForm) {
     contactForm.addEventListener('submit', function(e) {
